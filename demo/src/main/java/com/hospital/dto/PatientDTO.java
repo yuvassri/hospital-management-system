@@ -1,0 +1,22 @@
+package com.hospital.dto;
+
+import lombok.*;
+
+import java.time.LocalDate;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class PatientDTO {
+
+    private Long id;
+    private Long userId;
+    private String patientName;
+    private LocalDate dateOfBirth;
+    private String gender;
+    private String bloodGroup;
+    private String address;
+    private String emergencyContact;
+}
